@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Journal of Integrated Medical Sciences (JIMS)</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@700;900&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .font-serif-title { font-family: 'Merriweather', Georgia, serif; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased min-h-screen flex flex-col">
+  <div class="bg-slate-900 text-slate-300 text-xs py-2 px-4">
+    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-4">
+        <span>Journal Short Title: <strong class="text-white">JIMS</strong></span>
+        <span class="hidden sm:inline text-slate-500">|</span>
+        <span>Print ISSN: <span class="text-slate-100">[Pending]</span></span>
+        <span>Online ISSN: <span class="text-slate-100">[Pending]</span></span>
+      </div>
+      <span class="bg-teal-500/20 text-teal-300 border border-teal-400/30 px-2 py-0.5 rounded text-[11px] font-medium">Peer-Reviewed</span>
+    </div>
+  </div>
+
+  <header class="bg-gradient-to-r from-sky-950 via-sky-900 to-teal-900 text-white border-b border-sky-800">
+    <div class="max-w-6xl mx-auto px-4 py-6 sm:py-8 flex flex-col md:flex-row md:items-center md:justify-between gap-5">
+      <div class="flex items-start sm:items-center gap-4">
+        <div class="w-14 h-14 rounded-xl bg-white/10 border border-white/20 flex items-center justify-center shrink-0">
+          <svg class="w-8 h-8 text-teal-300" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+          </svg>
+        </div>
+        <div>
+          <p class="text-teal-300 text-xs font-semibold uppercase tracking-wider">Print &amp; Online</p>
+          <h1 class="font-serif-title text-2xl sm:text-3xl font-bold tracking-tight mt-0.5">Journal of Integrated Medical Sciences</h1>
+          <p class="text-sky-100/80 text-sm mt-1">An official publication dedicated to clinical, translational, and integrated medical research</p>
+        </div>
+      </div>
+      <div class="flex flex-wrap gap-2.5 shrink-0">
+        <button id="open-submit-btn" type="button" class="bg-teal-500 hover:bg-teal-400 text-slate-950 font-semibold text-sm px-4 py-2.5 rounded-lg shadow-sm transition cursor-pointer">Submit Manuscript</button>
+        <button id="open-subscribe-btn" type="button" class="bg-white/10 hover:bg-white/20 text-white border border-white/25 font-medium text-sm px-4 py-2.5 rounded-lg transition cursor-pointer">Print Subscription</button>
+      </div>
+    </div>
+    <nav class="bg-sky-950/60 border-t border-white/10">
+      <div class="max-w-6xl mx-auto px-4 flex flex-wrap items-center gap-1 sm:gap-2 py-2" id="nav-tabs">
+        <button type="button" data-tab="current" class="nav-tab px-3.5 py-2 rounded-md text-sm font-medium bg-white text-sky-950 transition cursor-pointer">Current Issue</button>
+        <button type="button" data-tab="archives" class="nav-tab px-3.5 py-2 rounded-md text-sm font-medium text-sky-100 hover:bg-white/10 transition cursor-pointer">Archives</button>
+        <button type="button" data-tab="scope" class="nav-tab px-3.5 py-2 rounded-md text-sm font-medium text-sky-100 hover:bg-white/10 transition cursor-pointer">Aims &amp; Scope</button>
+        <button type="button" data-tab="board" class="nav-tab px-3.5 py-2 rounded-md text-sm font-medium text-sky-100 hover:bg-white/10 transition cursor-pointer">Editorial Board</button>
+        <button type="button" data-tab="authors" class="nav-tab px-3.5 py-2 rounded-md text-sm font-medium text-sky-100 hover:bg-white/10 transition cursor-pointer">For Authors</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 py-8 grid grid-cols-1 lg:grid-cols-3 gap-8">
+    <div class="lg:col-span-2 space-y-6">
+      <section id="tab-current" class="tab-panel space-y-6">
+        <div class="bg-white rounded-xl border border-slate-200 p-6 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
+            <div>
+              <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-1 rounded-full">Volume 1, Issue 1 (2026)</span>
+              <h2 class="font-serif-title text-xl font-bold text-slate-900 mt-2">Inaugural Issue</h2>
+              <p class="text-sm text-slate-500 mt-0.5">Print &amp; Online • Double-Blind Peer Review</p>
+            </div>
+          </div>
+          <div id="articles-list" class="mt-5 divide-y divide-slate-100"></div>
+        </div>
+      </section>
+
+      <section id="tab-archives" class="tab-panel hidden bg-white rounded-xl border border-slate-200 p-6 shadow-sm space-y-4">
+        <h2 class="font-serif-title text-xl font-bold text-slate-900">Archives</h2>
+        <p class="text-sm text-slate-600">Published issues of the <strong>Journal of Integrated Medical Sciences</strong> will be listed here.</p>
+      </section>
+
+      <section id="tab-scope" class="tab-panel hidden bg-white rounded-xl border border-slate-200 p-6 shadow-sm space-y-4">
+        <h2 class="font-serif-title text-xl font-bold text-slate-900">Aims &amp; Scope</h2>
+        <p class="text-sm text-slate-600 leading-relaxed">The <strong>Journal of Integrated Medical Sciences (JIMS)</strong> publishes peer-reviewed original research, systematic reviews, clinical case reports, and short communications bridging clinical medicine, diagnostics, public health, and allied medical sciences.</p>
+      </section>
+
+      <section id="tab-board" class="tab-panel hidden bg-white rounded-xl border border-slate-200 p-6 shadow-sm space-y-4">
+        <h2 class="font-serif-title text-xl font-bold text-slate-900">Editorial Board</h2>
+        <p class="text-sm text-slate-600">Editorial Board members and institutional affiliations will be updated here.</p>
+      </section>
+
+      <section id="tab-authors" class="tab-panel hidden bg-white rounded-xl border border-slate-200 p-6 shadow-sm space-y-4">
+        <h2 class="font-serif-title text-xl font-bold text-slate-900">Information for Authors</h2>
+        <p class="text-sm text-slate-600">Prepare your manuscript according to ICMJE guidelines and submit via the Submit Manuscript button.</p>
+      </section>
+    </div>
+
+    <aside class="space-y-6">
+      <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm space-y-3">
+        <h3 class="font-semibold text-slate-900 text-sm uppercase tracking-wider">Journal Snapshot</h3>
+        <dl class="text-sm space-y-2">
+          <div class="flex justify-between gap-2 border-b border-slate-100 pb-2"><dt class="text-slate-500">Short Title</dt><dd class="font-semibold text-slate-900">JIMS</dd></div>
+          <div class="flex justify-between gap-2 border-b border-slate-100 pb-2"><dt class="text-slate-500">Format</dt><dd class="font-medium text-slate-800">Print &amp; Online</dd></div>
+          <div class="flex justify-between gap-2"><dt class="text-slate-500">Language</dt><dd class="font-medium text-slate-800">English</dd></div>
+        </dl>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="bg-slate-900 text-slate-400 text-xs py-6 px-4 mt-10">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
+      <p>&copy; 2026 Journal of Integrated Medical Sciences. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div id="submit-modal" class="fixed inset-0 bg-slate-900/60 hidden items-center justify-center p-4 z-50">
+    <div class="bg-white rounded-xl max-w-md w-full p-6 shadow-xl space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 class="font-serif-title text-lg font-bold text-slate-900">Submit Manuscript</h3>
+        <button id="close-submit-btn" type="button" class="text-slate-400 hover:text-slate-700 text-xl leading-none cursor-pointer">&times;</button>
+      </div>
+      <p class="text-sm text-slate-600">Send manuscripts to the editorial office or connect your submission email here.</p>
+    </div>
+  </div>
+
+  <div id="subscribe-modal" class="fixed inset-0 bg-slate-900/60 hidden items-center justify-center p-4 z-50">
+    <div class="bg-white rounded-xl max-w-md w-full p-6 shadow-xl space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 class="font-serif-title text-lg font-bold text-slate-900">Print Subscription</h3>
+        <button id="close-subscribe-btn" type="button" class="text-slate-400 hover:text-slate-700 text-xl leading-none cursor-pointer">&times;</button>
+      </div>
+      <p class="text-sm text-slate-600">Institutional and distributor print subscriptions for Journal of Integrated Medical Sciences.</p>
+    </div>
+  </div>
+
+  <script>
+    const sampleArticles = [
+      { section: 'Original Research', title: '[Sample Article 1] Clinical Outcomes of Integrated Care Models in Primary Healthcare Centers', authors: '[Author 1, Author 2 — Institution]', pages: 'pp. 1–9' },
+      { section: 'Review Article', title: '[Sample Article 2] Advances in Point-of-Care Diagnostics: A Systematic Review', authors: '[Author 1, Author 2 — Institution]', pages: 'pp. 10–18' }
+    ];
+    document.getElementById('articles-list').innerHTML = sampleArticles.map(a => `
+      <article class="py-4 space-y-1">
+        <div class="flex items-center justify-between text-xs"><span class="font-semibold text-teal-700 uppercase">${a.section}</span><span class="text-slate-400">${a.pages}</span></div>
+        <h3 class="font-serif-title text-base font-bold text-slate-900">${a.title}</h3>
+        <p class="text-xs text-slate-600">${a.authors}</p>
+      </article>
+    `).join('');
+
+    document.getElementById('nav-tabs').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-tab]');
+      if (!btn) return;
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
+      document.getElementById('tab-' + btn.dataset.tab).classList.remove('hidden');
+      document.querySelectorAll('.nav-tab').forEach(b => {
+        b.className = b === btn
+          ? 'nav-tab px-3.5 py-2 rounded-md text-sm font-medium bg-white text-sky-950 transition cursor-pointer'
+          : 'nav-tab px-3.5 py-2 rounded-md text-sm font-medium text-sky-100 hover:bg-white/10 transition cursor-pointer';
+      });
+    });
+
+    const toggleModal = (id, show) => {
+      const el = document.getElementById(id);
+      el.classList.toggle('hidden', !show);
+      el.classList.toggle('flex', show);
+    };
+    document.getElementById('open-submit-btn').onclick = () => toggleModal('submit-modal', true);
+    document.getElementById('close-submit-btn').onclick = () => toggleModal('submit-modal', false);
+    document.getElementById('open-subscribe-btn').onclick = () => toggleModal('subscribe-modal', true);
+    document.getElementById('close-subscribe-btn').onclick = () => toggleModal('subscribe-modal', false);
+  </script>
+</body>
+</html>
